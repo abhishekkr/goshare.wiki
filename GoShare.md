@@ -1,7 +1,6 @@
-## Go Share
-### is a time-machine written for state of any key-factor across a time-frame
-#### just supports key:val data-point reference (also name-space, and w/o timestamp as well)
-#### the main cog of this machine is "[leveldb](http://code.google.com/p/leveldb/)" and is written in "[GoLang](http://golang.org/)"
+#### is a time-machine written for state of any key-factor across a time-frame
+##### just supports key:val data-point reference (also name-space, and w/o timestamp as well)
+##### the main cog of this machine is "[leveldb](http://code.google.com/p/leveldb/)" and is written in "[GoLang](http://golang.org/)"
 #### this is the engine to power bigger vehicles like [MomentDB](https://github.com/abhishekkr/momentdb)
 
 ```ASCII
