@@ -1,3 +1,19 @@
+## Go Share
+### is a time-machine written for state of any key-factor across a time-frame
+#### just supports key:val data-point reference (also name-space, and w/o timestamp as well)
+#### the main cog of this machine is "[leveldb](http://code.google.com/p/leveldb/)" and is written in "[GoLang](http://golang.org/)"
+#### this is the engine to power bigger vehicles like [MomentDB](https://github.com/abhishekkr/momentdb)
+
+```ASCII
+                        __
+   ____ _____     _____/ /_  ____ _________
+  / __ `/ __ \   / ___/ __ \/ __ `/ ___/ _ \
+ / /_/ / /_/ /  (__  ) / / / /_/ / /  /  __/
+ \__, /\____/  /____/_/ /_/\__,_/_/   \___/
+/____/
+
+```
+
 #### What's the idea?
 
 A [TimeSeries DataStore](http://en.wikipedia.org/wiki/Time_series_database) i.e. a data store built especially for the need of key-value transactions within a time-frame. Particular use-case of tracking change of state for a particular factor over a period of time.
