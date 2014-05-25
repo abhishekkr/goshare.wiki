@@ -3,8 +3,8 @@
 A better look into how to use GoShare for your usability scenario.
 
 Learn how to use it over:
-* [HTTP]() at [wiki: GoShare over HTTP]()
-* [ZeroMQ]() at [wiki: GoShare over ZeroMQ]()
+* [HTTP]() at [wiki: GoShare over HTTP](https://github.com/abhishekkr/goshare/wiki/GoShare-over-HTTP)
+* [ZeroMQ]() at [wiki: GoShare over ZeroMQ](https://github.com/abhishekkr/goshare/wiki/GoShare-over-ZeroMQ)
 
 ---
 
