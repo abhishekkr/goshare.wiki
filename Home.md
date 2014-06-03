@@ -1,3 +1,5 @@
+##### *(in short)* **GoShare can be used to have *persistent* Time-Series, Namespace-KeyVal or typical Key-Val data-store over HTTP and ZeroMQ communication capability as independent server (or built-in for Golang applications).**
+
 * [GoShare](https://github.com/abhishekkr/goshare/wiki/GoShare): quick intro to it and alternatives
 > * [GoShare's Philosophy](https://github.com/abhishekkr/goshare/wiki/GoShare's-Philosophy) detailed philosophy around it
 
