@@ -44,6 +44,7 @@ Now you can just run ``` go run zxtra/gohttp_client.go ``` to fire some read, pu
 > You'll notice in a particular requirement -dbpath flag has been used to provide location of DB to be passed to GoShare. There are similar other flags available, which are:
 >
 > * dbpath     : path to create database at; Default: "/tmp/GO.DB"
+> * DBEngine   : can be set to a different db backend value to swithc, default is 'leveldb'. Currently other values supported are 'sqlite3'
 > * http-uri   : IP to connect while opening http port, Default: "0.0.0.0"
 > * http-port  : Port to open http server connection for GoShare, Default: "9999"
 > * req-port   : First port to bind ZeroMQ Request/Reply socket server, Default: "9797"
